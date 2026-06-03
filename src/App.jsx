@@ -562,8 +562,8 @@ const App = () => {
             <div>
               <h4 className="text-white font-bold mb-4 uppercase text-sm tracking-widest">Legal</h4>
               <ul className="space-y-2 text-sm mx-auto w-fit md:mx-0">
-                <li><a href="/privacidad" className="hover:text-amber-400 transition-colors">Política de Privacidad</a></li>
-                <li><a href="/terminos" className="hover:text-amber-400 transition-colors">Términos de Uso</a></li>
+                <li><a href="/privacidad.html" className="hover:text-amber-400 transition-colors">Política de Privacidad</a></li>
+                <li><a href="/terminos.html" className="hover:text-amber-400 transition-colors">Términos de Uso</a></li>
               </ul>
             </div>
           </div>
