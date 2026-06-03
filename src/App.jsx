@@ -192,7 +192,7 @@ const App = () => {
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-green-950 opacity-40"></div>
-          <div className="absolute inset-0 bg-gradient-to-t from-green-950 via-transparent to-transparent"></div>
+          <div className="absolute inset-0 bg-linear-to-t from-green-950 via-transparent to-transparent"></div>
         </div>
 
         <div className="container mx-auto px-4 md:px-8 relative z-10 text-center md:text-left pt-10">
@@ -228,7 +228,7 @@ const App = () => {
       <section aria-label="Estadísticas del Despacho" className="bg-white shadow-lg relative z-20 -mt-10 mx-4 md:mx-8 rounded-lg p-6 md:p-10 max-w-6xl lg:mx-auto border-b-4 border-amber-500">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 divide-y md:divide-y-0 md:divide-x divide-slate-200">
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 p-2 text-center sm:text-left">
-            <div className="flex-shrink-0">
+            <div className="shrink-0">
               <Award className="text-amber-600 w-12 h-12 mx-auto sm:mx-0" />
             </div>
             <div>
@@ -237,7 +237,7 @@ const App = () => {
             </div>
           </div>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 p-2 text-center sm:text-left">
-            <div className="flex-shrink-0">
+            <div className="shrink-0">
               <Users className="text-amber-600 w-12 h-12 mx-auto sm:mx-0" />
             </div>
             <div>
@@ -246,7 +246,7 @@ const App = () => {
             </div>
           </div>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4 p-2 text-center sm:text-left">
-            <div className="flex-shrink-0">
+            <div className="shrink-0">
               <CheckCircle className="text-amber-600 w-12 h-12 mx-auto sm:mx-0" />
             </div>
             <div>
@@ -264,8 +264,8 @@ const App = () => {
 
             <div className="w-full lg:w-1/3 flex justify-center lg:justify-start">
               <div className="relative w-full max-w-xs lg:max-w-full">
-                <div className="absolute -top-6 -left-6 w-24 h-24 bg-amber-500 rounded-tl-3xl -z-0"></div>
-                <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-green-900 rounded-br-3xl -z-0"></div>
+                <div className="absolute -top-6 -left-6 w-24 h-24 bg-amber-500 rounded-tl-3xl z-0"></div>
+                <div className="absolute -bottom-6 -right-6 w-24 h-24 bg-green-900 rounded-br-3xl z-0"></div>
                 <div className="relative z-10 rounded-sm overflow-hidden shadow-2xl border-8 border-white">
                   <img
                     src={fotoEquipo}
@@ -293,7 +293,7 @@ const App = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-left w-fit mx-auto md:w-full md:mx-0">
                   {['Atención Personalizada', 'Estrategia Legal Integral', 'Transparencia Total', 'Resultados Comprobados'].map((feature) => (
                     <div key={feature} className="flex items-center space-x-2 justify-start">
-                      <div className="w-2 h-2 bg-amber-500 rounded-full flex-shrink-0"></div>
+                      <div className="w-2 h-2 bg-amber-500 rounded-full shrink-0"></div>
                       <span className="text-green-900 font-medium">{feature}</span>
                     </div>
                   ))}
@@ -510,7 +510,7 @@ const App = () => {
 
                 {formStatus === 'error' && (
                   <div className="bg-red-50 text-red-800 p-4 rounded-sm flex items-start gap-2 border border-red-200">
-                    <AlertCircle className="w-5 h-5 flex-shrink-0 mt-0.5" />
+                    <AlertCircle className="w-5 h-5 shrink-0 mt-0.5" />
                     <p className="text-sm">Hubo un error al enviar el mensaje. Por favor intente nuevamente o contáctenos por WhatsApp.</p>
                   </div>
                 )}
