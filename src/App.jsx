@@ -13,9 +13,7 @@ import {
   ArrowRight,
   Award,
   Users,
-  Facebook,
   Instagram,
-  Linkedin,
   Loader2,
   CheckCircle2,
   AlertCircle
@@ -415,8 +413,6 @@ const App = () => {
                   >
                     <Instagram size={20} />
                   </a>
-                  <a href="#" className="bg-green-900 text-white p-2 rounded-full hover:bg-amber-500 transition-colors"><Facebook size={20} /></a>
-                  <a href="#" className="bg-green-900 text-white p-2 rounded-full hover:bg-amber-500 transition-colors"><Linkedin size={20} /></a>
                 </div>
               </div>
             </div>
